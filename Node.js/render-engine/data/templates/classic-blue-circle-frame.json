@@ -1,0 +1,508 @@
+{
+  "id": "classic-blue-circle-frame",
+  "version": "1.0",
+  "preset": "classic-blue-circle-frame",
+  "title": "Clean corporate blue Circle Frame",
+  "subtitle": "Modern serif layout with photo/logo block with tuned spacing for editor-based customization",
+  "shortDescription": "A clean, spacious visiting-card template inspired by your reference screenshots. Variant 6 with safer text spacing and editor-friendly image placement.",
+  "category": "Business Cards",
+  "productLabel": "Standard Visiting Cards",
+  "priceLabel": "100 for INR 255.00",
+  "rating": 4.6,
+  "reviewCount": 1196,
+  "resultCount": 2860,
+  "themeOptions": [
+    {
+      "id": "sky",
+      "label": "Sky",
+      "colors": [
+        "#5D97D9",
+        "#767676",
+        "#62A98C",
+        "#D83E51"
+      ],
+      "roles": {
+        "primary": "#5D97D9",
+        "secondary": "#767676",
+        "accent": "#5D97D9",
+        "accentSoft": "#DDEBFA"
+      }
+    },
+    {
+      "id": "teal",
+      "label": "Teal",
+      "colors": [
+        "#1D8C86",
+        "#666666",
+        "#3E5667",
+        "#D35A5A"
+      ],
+      "roles": {
+        "primary": "#1D8C86",
+        "secondary": "#666666",
+        "accent": "#1D8C86",
+        "accentSoft": "#D8F1EE"
+      }
+    }
+  ],
+  "canvas": {
+    "width": 1050,
+    "height": 600,
+    "backgroundColor": "#FFFFFF",
+    "dpi": 300,
+    "print": {
+      "bleed": {
+        "value": 3,
+        "unit": "mm"
+      },
+      "safeMargin": {
+        "value": 3,
+        "unit": "mm"
+      },
+      "showCropMarks": true,
+      "showSafetyGuides": true,
+      "colorProfile": "cmyk"
+    }
+  },
+  "assets": {
+    "images": [],
+    "fonts": []
+  },
+  "pages": [
+    {
+      "name": "front",
+      "metadata": {
+        "themeId": "sky",
+        "imageSlots": [
+          {
+            "id": "logoPhoto",
+            "side": "front",
+            "label": "Logo or photo",
+            "left": 88,
+            "top": 118,
+            "width": 140,
+            "height": 140,
+            "frame": "circle"
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "bg",
+          "type": "rect",
+          "visible": true,
+          "zIndex": 1,
+          "properties": {
+            "left": 0,
+            "top": 0,
+            "width": 1050,
+            "height": 600,
+            "fill": "#FFFFFF",
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "logoPhoto-box",
+          "type": "rect",
+          "visible": true,
+          "zIndex": 3,
+          "editor": {
+            "kind": "image-placeholder",
+            "slotId": "logoPhoto"
+          },
+          "properties": {
+            "left": 88,
+            "top": 118,
+            "width": 140,
+            "height": 140,
+            "fill": "#D9D9D9",
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "logoPhoto-label",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 4,
+          "editor": {
+            "kind": "image-placeholder",
+            "slotId": "logoPhoto"
+          },
+          "properties": {
+            "text": "Your Photo\nor\nLogo Here",
+            "left": 96,
+            "top": 140,
+            "width": 124,
+            "fontSize": 20,
+            "fill": "#8C8C8C",
+            "fontFamily": "Segoe UI",
+            "textAlign": "center",
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "company",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 10,
+          "editor": {
+            "kind": "text",
+            "fieldId": "companyName",
+            "label": "Company Name",
+            "paletteRole": "primary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "Company Name",
+            "left": 260,
+            "top": 132,
+            "width": 440,
+            "fontSize": 54,
+            "fill": "#5D97D9",
+            "fontWeight": "bold",
+            "fontFamily": "Georgia",
+            "textAlign": "left",
+            "editable": true
+          }
+        },
+        {
+          "id": "message",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 11,
+          "editor": {
+            "kind": "text",
+            "fieldId": "companyMessage",
+            "label": "Company Message",
+            "paletteRole": "secondary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "Company Message",
+            "left": 260,
+            "top": 203,
+            "width": 320,
+            "fontSize": 26,
+            "fill": "#767676",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "left",
+            "editable": true
+          }
+        },
+        {
+          "id": "name",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 12,
+          "editor": {
+            "kind": "text",
+            "fieldId": "fullName",
+            "label": "Full Name",
+            "paletteRole": "primary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "Full Name",
+            "left": 736,
+            "top": 280,
+            "width": 240,
+            "fontSize": 44,
+            "fill": "#5D97D9",
+            "fontWeight": "bold",
+            "fontFamily": "Georgia",
+            "textAlign": "right",
+            "editable": true
+          }
+        },
+        {
+          "id": "title",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 13,
+          "editor": {
+            "kind": "text",
+            "fieldId": "jobTitle",
+            "label": "Job Title",
+            "paletteRole": "secondary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "Job Title",
+            "left": 780,
+            "top": 338,
+            "width": 196,
+            "fontSize": 27,
+            "fill": "#767676",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "right",
+            "editable": true
+          }
+        },
+        {
+          "id": "email",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 14,
+          "editor": {
+            "kind": "text",
+            "fieldId": "emailOther",
+            "label": "Email / Other",
+            "paletteRole": "secondary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "Email / Other",
+            "left": 710,
+            "top": 388,
+            "width": 266,
+            "fontSize": 24,
+            "fill": "#767676",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "right",
+            "editable": true
+          }
+        },
+        {
+          "id": "accent-soft",
+          "type": "line",
+          "visible": true,
+          "zIndex": 15,
+          "editor": {
+            "kind": "shape",
+            "paletteRole": "accentSoft"
+          },
+          "properties": {
+            "points": [
+              88,
+              435,
+              960,
+              435
+            ],
+            "stroke": "#DDEBFA",
+            "strokeWidth": 10,
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "accent",
+          "type": "line",
+          "visible": true,
+          "zIndex": 16,
+          "editor": {
+            "kind": "shape",
+            "paletteRole": "accent"
+          },
+          "properties": {
+            "points": [
+              88,
+              435,
+              930,
+              435
+            ],
+            "stroke": "#5D97D9",
+            "strokeWidth": 10,
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "address1",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 17,
+          "editor": {
+            "kind": "text",
+            "fieldId": "addressLine1",
+            "label": "Address Line 1",
+            "paletteRole": "secondary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "Address Line 1",
+            "left": 88,
+            "top": 474,
+            "width": 280,
+            "fontSize": 25,
+            "fill": "#767676",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "left",
+            "editable": true
+          }
+        },
+        {
+          "id": "address2",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 18,
+          "editor": {
+            "kind": "text",
+            "fieldId": "addressLine2",
+            "label": "Address Line 2",
+            "paletteRole": "secondary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "Address Line 2",
+            "left": 88,
+            "top": 512,
+            "width": 280,
+            "fontSize": 25,
+            "fill": "#767676",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "left",
+            "editable": true
+          }
+        },
+        {
+          "id": "web",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 19,
+          "editor": {
+            "kind": "text",
+            "fieldId": "webOther",
+            "label": "Web / Other",
+            "paletteRole": "secondary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "Web / Other",
+            "left": 88,
+            "top": 550,
+            "width": 260,
+            "fontSize": 25,
+            "fill": "#767676",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "left",
+            "editable": true
+          }
+        },
+        {
+          "id": "phone",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 20,
+          "editor": {
+            "kind": "text",
+            "fieldId": "phoneOther",
+            "label": "Phone / Other",
+            "paletteRole": "secondary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "Phone / Other",
+            "left": 722,
+            "top": 550,
+            "width": 254,
+            "fontSize": 25,
+            "fill": "#767676",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "right",
+            "editable": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "back",
+      "metadata": {
+        "themeId": "sky"
+      },
+      "layers": [
+        {
+          "id": "back-bg",
+          "type": "rect",
+          "visible": true,
+          "zIndex": 1,
+          "properties": {
+            "left": 0,
+            "top": 0,
+            "width": 1050,
+            "height": 600,
+            "fill": "#EFF5FB",
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "back-band",
+          "type": "rect",
+          "visible": true,
+          "zIndex": 2,
+          "editor": {
+            "kind": "shape",
+            "paletteRole": "primary"
+          },
+          "properties": {
+            "left": 0,
+            "top": 0,
+            "width": 1050,
+            "height": 110,
+            "fill": "#5D97D9",
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "backHeadline",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 3,
+          "editor": {
+            "kind": "text",
+            "fieldId": "backHeadline",
+            "label": "Back Headline",
+            "pageName": "back"
+          },
+          "properties": {
+            "text": "Make a memorable first impression.",
+            "left": 90,
+            "top": 162,
+            "width": 880,
+            "fontSize": 48,
+            "fill": "#344554",
+            "fontWeight": "bold",
+            "fontFamily": "Georgia",
+            "textAlign": "left",
+            "editable": true
+          }
+        },
+        {
+          "id": "backBody",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 4,
+          "editor": {
+            "kind": "text",
+            "fieldId": "backBody",
+            "label": "Back Description",
+            "pageName": "back"
+          },
+          "properties": {
+            "text": "Add a QR code, offer, slogan, or appointment reminder on the reverse side.",
+            "left": 90,
+            "top": 267,
+            "width": 880,
+            "fontSize": 31,
+            "fill": "#576674",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "left",
+            "editable": true
+          }
+        }
+      ]
+    }
+  ]
+}

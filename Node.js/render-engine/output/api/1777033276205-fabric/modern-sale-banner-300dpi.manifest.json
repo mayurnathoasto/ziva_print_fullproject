@@ -1,0 +1,88 @@
+{
+  "fileName": "modern-sale-banner-300dpi",
+  "generatedAt": "2026-04-24T12:21:17.179Z",
+  "pageCount": 1,
+  "print": {
+    "dpi": 300,
+    "bleed": 35,
+    "safeMargin": 71,
+    "showCropMarks": false,
+    "showSafetyGuides": false,
+    "colorProfile": "srgb"
+  },
+  "outputs": [
+    {
+      "format": "png",
+      "outputPath": "C:\\Users\\pc\\OneDrive\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1777033276205-fabric\\modern-sale-banner-300dpi.png",
+      "bytes": 77786,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 71,
+      "colorProfile": "srgb",
+      "pageCount": 1,
+      "pageIndex": 1,
+      "pageName": "post"
+    },
+    {
+      "format": "jpg",
+      "outputPath": "C:\\Users\\pc\\OneDrive\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1777033276205-fabric\\modern-sale-banner-300dpi.jpg",
+      "bytes": 106477,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 71,
+      "colorProfile": "srgb",
+      "pageCount": 1,
+      "pageIndex": 1,
+      "pageName": "post"
+    },
+    {
+      "format": "webp",
+      "outputPath": "C:\\Users\\pc\\OneDrive\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1777033276205-fabric\\modern-sale-banner-300dpi.webp",
+      "bytes": 43394,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 71,
+      "colorProfile": "srgb",
+      "pageCount": 1,
+      "pageIndex": 1,
+      "pageName": "post"
+    },
+    {
+      "format": "tiff",
+      "outputPath": "C:\\Users\\pc\\OneDrive\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1777033276205-fabric\\modern-sale-banner-300dpi.tiff",
+      "bytes": 121416,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 71,
+      "colorProfile": "srgb",
+      "pageCount": 1,
+      "pageIndex": 1,
+      "pageName": "post"
+    },
+    {
+      "format": "svg",
+      "outputPath": "C:\\Users\\pc\\OneDrive\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1777033276205-fabric\\modern-sale-banner-300dpi.svg",
+      "bytes": 110876,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 71,
+      "colorProfile": "srgb",
+      "pageCount": 1,
+      "pageIndex": 1,
+      "pageName": "post"
+    },
+    {
+      "format": "pdf",
+      "outputPath": "C:\\Users\\pc\\OneDrive\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1777033276205-fabric\\modern-sale-banner-300dpi.pdf",
+      "bytes": 62214,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 71,
+      "colorProfile": "srgb",
+      "pageCount": 1,
+      "pageIndex": 1,
+      "pageName": "post"
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,63 @@
+{
+  "fileName": "my-image-output",
+  "generatedAt": "2026-04-30T10:52:13.726Z",
+  "pageCount": 1,
+  "print": {
+    "dpi": 300,
+    "bleed": 0,
+    "safeMargin": 0,
+    "showCropMarks": true,
+    "showSafetyGuides": false,
+    "colorProfile": "cmyk"
+  },
+  "outputs": [
+    {
+      "format": "png",
+      "outputPath": "C:\\Users\\pc\\OneDrive\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1777546333038-sync\\my-image-output.png",
+      "bytes": 37294,
+      "dpi": 300,
+      "bleed": 0,
+      "safeMargin": 0,
+      "colorProfile": "srgb",
+      "pageIndex": 1,
+      "pageName": "page-1"
+    },
+    {
+      "format": "jpg",
+      "outputPath": "C:\\Users\\pc\\OneDrive\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1777546333038-sync\\my-image-output.jpg",
+      "bytes": 1046057,
+      "dpi": 300,
+      "bleed": 0,
+      "safeMargin": 0,
+      "colorProfile": "cmyk",
+      "pageIndex": 1,
+      "pageName": "page-1"
+    },
+    {
+      "format": "webp",
+      "outputPath": "C:\\Users\\pc\\OneDrive\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1777546333038-sync\\my-image-output.webp",
+      "bytes": 13632,
+      "dpi": 300,
+      "bleed": 0,
+      "safeMargin": 0,
+      "colorProfile": "srgb",
+      "pageIndex": 1,
+      "pageName": "page-1"
+    },
+    {
+      "format": "pdf",
+      "outputPath": "C:\\Users\\pc\\OneDrive\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1777546333038-sync\\my-image-output.pdf",
+      "bytes": 32627,
+      "dpi": 300,
+      "bleed": 0,
+      "safeMargin": 0,
+      "colorProfile": "srgb",
+      "pageIndex": 1,
+      "pageName": "page-1"
+    }
+  ],
+  "notes": [
+    "CMYK color conversion is applied to TIFF and JPEG outputs.",
+    "PDF is generated through Skia/Fabric and remains RGB/vector-friendly in this stack; use the TIFF or JPEG companion for strict CMYK print workflows."
+  ]
+}

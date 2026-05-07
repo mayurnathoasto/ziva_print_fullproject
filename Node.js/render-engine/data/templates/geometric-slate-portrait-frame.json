@@ -1,0 +1,522 @@
+{
+  "id": "geometric-slate-portrait-frame",
+  "version": "1.0",
+  "preset": "geometric-slate-portrait-frame",
+  "title": "Geometric slate Portrait Frame",
+  "subtitle": "Editorial shapes with modern right-aligned details with tuned spacing for editor-based customization",
+  "shortDescription": "A structured layout for architects, agencies, and high-design studios. Variant 5 with safer text spacing and editor-friendly image placement.",
+  "category": "Business Cards",
+  "productLabel": "Standard Visiting Cards",
+  "priceLabel": "100 for INR 250.00",
+  "rating": 4.6,
+  "reviewCount": 1196,
+  "resultCount": 2860,
+  "themeOptions": [
+    {
+      "id": "slate",
+      "label": "Slate",
+      "colors": [
+        "#566C88",
+        "#C7B789",
+        "#9BA6B8",
+        "#D9E3F2"
+      ],
+      "roles": {
+        "primary": "#566C88",
+        "secondary": "#7B756B",
+        "shapeDark": "#566C88",
+        "shapeLight": "#C7B789",
+        "shapeMid": "#9BA6B8"
+      }
+    },
+    {
+      "id": "emerald",
+      "label": "Emerald",
+      "colors": [
+        "#2E706B",
+        "#D1B474",
+        "#ABC4C0",
+        "#E8F1F0"
+      ],
+      "roles": {
+        "primary": "#2E706B",
+        "secondary": "#6E695E",
+        "shapeDark": "#2E706B",
+        "shapeLight": "#D1B474",
+        "shapeMid": "#ABC4C0"
+      }
+    }
+  ],
+  "canvas": {
+    "width": 1050,
+    "height": 600,
+    "backgroundColor": "#FFFFFF",
+    "dpi": 300,
+    "print": {
+      "bleed": {
+        "value": 3,
+        "unit": "mm"
+      },
+      "safeMargin": {
+        "value": 3,
+        "unit": "mm"
+      },
+      "showCropMarks": true,
+      "showSafetyGuides": true,
+      "colorProfile": "cmyk"
+    }
+  },
+  "assets": {
+    "images": [],
+    "fonts": []
+  },
+  "pages": [
+    {
+      "name": "front",
+      "metadata": {
+        "themeId": "slate",
+        "imageSlots": [
+          {
+            "id": "geoPhoto",
+            "side": "front",
+            "label": "Photo",
+            "left": 118,
+            "top": 156,
+            "width": 190,
+            "height": 190,
+            "frame": "rounded"
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "bg",
+          "type": "rect",
+          "visible": true,
+          "zIndex": 1,
+          "properties": {
+            "left": 0,
+            "top": 0,
+            "width": 1050,
+            "height": 600,
+            "fill": "#FFFFFF",
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "geoPhoto-box",
+          "type": "rect",
+          "visible": true,
+          "zIndex": 5,
+          "editor": {
+            "kind": "image-placeholder",
+            "slotId": "geoPhoto"
+          },
+          "properties": {
+            "left": 118,
+            "top": 156,
+            "width": 190,
+            "height": 190,
+            "fill": "#D9D9D9",
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "geoPhoto-label",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 6,
+          "editor": {
+            "kind": "image-placeholder",
+            "slotId": "geoPhoto"
+          },
+          "properties": {
+            "text": "Photo",
+            "left": 126,
+            "top": 178,
+            "width": 174,
+            "fontSize": 20,
+            "fill": "#8C8C8C",
+            "fontFamily": "Segoe UI",
+            "textAlign": "center",
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "shape-a",
+          "type": "polygon",
+          "visible": true,
+          "zIndex": 2,
+          "editor": {
+            "kind": "shape",
+            "paletteRole": "shapeLight"
+          },
+          "properties": {
+            "left": 0,
+            "top": 0,
+            "points": [
+              {
+                "x": 0,
+                "y": 0
+              },
+              {
+                "x": 250,
+                "y": 0
+              },
+              {
+                "x": 145,
+                "y": 175
+              },
+              {
+                "x": 0,
+                "y": 175
+              }
+            ],
+            "fill": "#C7B789",
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "shape-b",
+          "type": "polygon",
+          "visible": true,
+          "zIndex": 3,
+          "editor": {
+            "kind": "shape",
+            "paletteRole": "shapeMid"
+          },
+          "properties": {
+            "left": 0,
+            "top": 0,
+            "points": [
+              {
+                "x": 0,
+                "y": 130
+              },
+              {
+                "x": 260,
+                "y": 365
+              },
+              {
+                "x": 0,
+                "y": 600
+              }
+            ],
+            "fill": "#9BA6B8",
+            "opacity": 0.35,
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "shape-c",
+          "type": "polygon",
+          "visible": true,
+          "zIndex": 4,
+          "editor": {
+            "kind": "shape",
+            "paletteRole": "shapeDark"
+          },
+          "properties": {
+            "left": 0,
+            "top": 0,
+            "points": [
+              {
+                "x": 100,
+                "y": 110
+              },
+              {
+                "x": 380,
+                "y": 355
+              },
+              {
+                "x": 100,
+                "y": 600
+              }
+            ],
+            "fill": "#566C88",
+            "opacity": 0.45,
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "company",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 6,
+          "editor": {
+            "kind": "text",
+            "fieldId": "companyName",
+            "label": "Company Name",
+            "paletteRole": "primary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "COMPANY NAME",
+            "left": 590,
+            "top": 102,
+            "width": 330,
+            "fontSize": 32,
+            "fill": "#566C88",
+            "fontWeight": "bold",
+            "fontFamily": "Georgia",
+            "textAlign": "right",
+            "editable": true
+          }
+        },
+        {
+          "id": "web",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 7,
+          "editor": {
+            "kind": "text",
+            "fieldId": "webOther",
+            "label": "Web / Other",
+            "paletteRole": "secondary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "Web / Other",
+            "left": 646,
+            "top": 148,
+            "width": 274,
+            "fontSize": 18,
+            "fill": "#7B756B",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "right",
+            "editable": true
+          }
+        },
+        {
+          "id": "fullName",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 8,
+          "editor": {
+            "kind": "text",
+            "fieldId": "fullName",
+            "label": "Full Name",
+            "paletteRole": "primary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "FULL NAME",
+            "left": 582,
+            "top": 243,
+            "width": 338,
+            "fontSize": 34,
+            "fill": "#566C88",
+            "fontWeight": "bold",
+            "fontFamily": "Georgia",
+            "textAlign": "right",
+            "editable": true
+          }
+        },
+        {
+          "id": "jobTitle",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 9,
+          "editor": {
+            "kind": "text",
+            "fieldId": "jobTitle",
+            "label": "Job Title",
+            "paletteRole": "secondary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "Job Title",
+            "left": 654,
+            "top": 294,
+            "width": 266,
+            "fontSize": 23,
+            "fill": "#7B756B",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "right",
+            "editable": true
+          }
+        },
+        {
+          "id": "address1",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 10,
+          "editor": {
+            "kind": "text",
+            "fieldId": "addressLine1",
+            "label": "Address Line 1",
+            "paletteRole": "secondary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "Address Line 1",
+            "left": 634,
+            "top": 406,
+            "width": 286,
+            "fontSize": 20,
+            "fill": "#7B756B",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "right",
+            "editable": true
+          }
+        },
+        {
+          "id": "address2",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 11,
+          "editor": {
+            "kind": "text",
+            "fieldId": "addressLine2",
+            "label": "Address Line 2",
+            "paletteRole": "secondary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "Address Line 2",
+            "left": 634,
+            "top": 440,
+            "width": 286,
+            "fontSize": 20,
+            "fill": "#7B756B",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "right",
+            "editable": true
+          }
+        },
+        {
+          "id": "email",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 12,
+          "editor": {
+            "kind": "text",
+            "fieldId": "emailOther",
+            "label": "Email / Other",
+            "paletteRole": "secondary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "Email / Other",
+            "left": 612,
+            "top": 474,
+            "width": 308,
+            "fontSize": 20,
+            "fill": "#7B756B",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "right",
+            "editable": true
+          }
+        },
+        {
+          "id": "phone",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 13,
+          "editor": {
+            "kind": "text",
+            "fieldId": "phoneOther",
+            "label": "Phone / Other",
+            "paletteRole": "secondary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "Phone / Other",
+            "left": 612,
+            "top": 508,
+            "width": 308,
+            "fontSize": 20,
+            "fill": "#7B756B",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "right",
+            "editable": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "back",
+      "metadata": {
+        "themeId": "slate"
+      },
+      "layers": [
+        {
+          "id": "back-bg",
+          "type": "rect",
+          "visible": true,
+          "zIndex": 1,
+          "properties": {
+            "left": 0,
+            "top": 0,
+            "width": 1050,
+            "height": 600,
+            "fill": "#F7F8FA",
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "backHeadline",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 2,
+          "editor": {
+            "kind": "text",
+            "fieldId": "backHeadline",
+            "label": "Back Headline",
+            "paletteRole": "primary",
+            "pageName": "back"
+          },
+          "properties": {
+            "text": "Architectural, editorial, and brand-ready",
+            "left": 140,
+            "top": 180,
+            "width": 790,
+            "fontSize": 48,
+            "fill": "#566C88",
+            "fontWeight": "bold",
+            "fontFamily": "Georgia",
+            "textAlign": "center",
+            "editable": true
+          }
+        },
+        {
+          "id": "backBody",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 3,
+          "editor": {
+            "kind": "text",
+            "fieldId": "backBody",
+            "label": "Back Description",
+            "pageName": "back"
+          },
+          "properties": {
+            "text": "Use the reverse side for services, social handles, coupons, or directions.",
+            "left": 150,
+            "top": 285,
+            "width": 770,
+            "fontSize": 29,
+            "fill": "#6B675E",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "center",
+            "editable": true
+          }
+        }
+      ]
+    }
+  ]
+}

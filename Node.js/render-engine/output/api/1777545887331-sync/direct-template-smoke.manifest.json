@@ -1,0 +1,29 @@
+{
+  "fileName": "direct-template-smoke",
+  "generatedAt": "2026-04-30T10:44:48.200Z",
+  "pageCount": 1,
+  "print": {
+    "dpi": 300,
+    "bleed": 35,
+    "safeMargin": 35,
+    "showCropMarks": true,
+    "showSafetyGuides": false,
+    "colorProfile": "cmyk"
+  },
+  "outputs": [
+    {
+      "format": "png",
+      "outputPath": "C:\\Users\\pc\\OneDrive\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1777545887331-sync\\direct-template-smoke.png",
+      "bytes": 28291,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "srgb",
+      "pageIndex": 1,
+      "pageName": "page-1"
+    }
+  ],
+  "notes": [
+    "CMYK color conversion is applied to TIFF and JPEG outputs."
+  ]
+}

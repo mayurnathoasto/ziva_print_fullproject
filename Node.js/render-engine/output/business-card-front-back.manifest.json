@@ -1,0 +1,75 @@
+{
+  "fileName": "business-card-front-back",
+  "generatedAt": "2026-04-07T07:29:36.596Z",
+  "pageCount": 2,
+  "print": {
+    "dpi": 300,
+    "bleed": 35,
+    "safeMargin": 35,
+    "showCropMarks": true,
+    "showSafetyGuides": false,
+    "colorProfile": "cmyk"
+  },
+  "outputs": [
+    {
+      "format": "pdf",
+      "outputPath": "C:\\Users\\e\\Desktop\\Node.js\\Node.js\\render-engine\\output\\business-card-front-back.pdf",
+      "bytes": 34370,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "srgb",
+      "pageCount": 2,
+      "note": "PDF is generated through Skia/Fabric and remains RGB/vector-friendly in this stack; use the TIFF or JPEG companion for strict CMYK print workflows."
+    },
+    {
+      "format": "png",
+      "outputPath": "C:\\Users\\e\\Desktop\\Node.js\\Node.js\\render-engine\\output\\business-card-front-back-page-01.png",
+      "bytes": 22950,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "srgb",
+      "pageIndex": 1,
+      "pageName": "front"
+    },
+    {
+      "format": "png",
+      "outputPath": "C:\\Users\\e\\Desktop\\Node.js\\Node.js\\render-engine\\output\\business-card-front-back-page-02.png",
+      "bytes": 29313,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "srgb",
+      "pageIndex": 2,
+      "pageName": "back"
+    },
+    {
+      "format": "tiff",
+      "outputPath": "C:\\Users\\e\\Desktop\\Node.js\\Node.js\\render-engine\\output\\business-card-front-back-page-01.tiff",
+      "bytes": 975504,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "cmyk",
+      "pageIndex": 1,
+      "pageName": "front"
+    },
+    {
+      "format": "tiff",
+      "outputPath": "C:\\Users\\e\\Desktop\\Node.js\\Node.js\\render-engine\\output\\business-card-front-back-page-02.tiff",
+      "bytes": 988840,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "cmyk",
+      "pageIndex": 2,
+      "pageName": "back"
+    }
+  ],
+  "notes": [
+    "Multi-page PDF export is enabled for front/back or other multi-page templates.",
+    "CMYK color conversion is applied to TIFF and JPEG outputs.",
+    "PDF is generated through Skia/Fabric and remains RGB/vector-friendly in this stack; use the TIFF or JPEG companion for strict CMYK print workflows."
+  ]
+}

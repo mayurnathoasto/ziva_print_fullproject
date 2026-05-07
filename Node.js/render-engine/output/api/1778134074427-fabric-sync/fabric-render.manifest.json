@@ -1,0 +1,45 @@
+{
+  "fileName": "fabric-render",
+  "generatedAt": "2026-05-07T06:07:55.306Z",
+  "pageCount": 1,
+  "print": {
+    "dpi": 300,
+    "bleed": 0,
+    "safeMargin": 0,
+    "showCropMarks": true,
+    "showSafetyGuides": false,
+    "colorProfile": "cmyk"
+  },
+  "outputs": [
+    {
+      "format": "pdf",
+      "outputPath": "C:\\wamp64\\www\\work_latest1\\jiva_print\\Node.js\\render-engine\\output\\api\\1778134074427-fabric-sync\\fabric-render.pdf",
+      "bytes": 27509,
+      "dpi": 300,
+      "bleed": 0,
+      "safeMargin": 0,
+      "colorProfile": "srgb",
+      "pageCount": 1,
+      "pageIndex": 1,
+      "pageName": "page-1",
+      "note": "CMYK color conversion is applied to TIFF and JPEG outputs."
+    },
+    {
+      "format": "png",
+      "outputPath": "C:\\wamp64\\www\\work_latest1\\jiva_print\\Node.js\\render-engine\\output\\api\\1778134074427-fabric-sync\\fabric-render.png",
+      "bytes": 71730,
+      "dpi": 300,
+      "bleed": 0,
+      "safeMargin": 0,
+      "colorProfile": "srgb",
+      "pageCount": 1,
+      "pageIndex": 1,
+      "pageName": "page-1",
+      "note": "CMYK color conversion is applied to TIFF and JPEG outputs."
+    }
+  ],
+  "notes": [
+    "CMYK color conversion is applied to TIFF and JPEG outputs.",
+    "PDF is generated through Skia/Fabric and remains RGB/vector-friendly in this stack; use the TIFF or JPEG companion for strict CMYK print workflows."
+  ]
+}

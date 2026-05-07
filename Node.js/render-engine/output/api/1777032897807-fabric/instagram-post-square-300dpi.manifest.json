@@ -1,0 +1,88 @@
+{
+  "fileName": "instagram-post-square-300dpi",
+  "generatedAt": "2026-04-24T12:14:58.650Z",
+  "pageCount": 1,
+  "print": {
+    "dpi": 300,
+    "bleed": 35,
+    "safeMargin": 71,
+    "showCropMarks": false,
+    "showSafetyGuides": false,
+    "colorProfile": "srgb"
+  },
+  "outputs": [
+    {
+      "format": "png",
+      "outputPath": "C:\\Users\\pc\\OneDrive\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1777032897807-fabric\\instagram-post-square-300dpi.png",
+      "bytes": 68653,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 71,
+      "colorProfile": "srgb",
+      "pageCount": 1,
+      "pageIndex": 1,
+      "pageName": "post"
+    },
+    {
+      "format": "jpg",
+      "outputPath": "C:\\Users\\pc\\OneDrive\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1777032897807-fabric\\instagram-post-square-300dpi.jpg",
+      "bytes": 100007,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 71,
+      "colorProfile": "srgb",
+      "pageCount": 1,
+      "pageIndex": 1,
+      "pageName": "post"
+    },
+    {
+      "format": "webp",
+      "outputPath": "C:\\Users\\pc\\OneDrive\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1777032897807-fabric\\instagram-post-square-300dpi.webp",
+      "bytes": 41984,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 71,
+      "colorProfile": "srgb",
+      "pageCount": 1,
+      "pageIndex": 1,
+      "pageName": "post"
+    },
+    {
+      "format": "tiff",
+      "outputPath": "C:\\Users\\pc\\OneDrive\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1777032897807-fabric\\instagram-post-square-300dpi.tiff",
+      "bytes": 89244,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 71,
+      "colorProfile": "srgb",
+      "pageCount": 1,
+      "pageIndex": 1,
+      "pageName": "post"
+    },
+    {
+      "format": "svg",
+      "outputPath": "C:\\Users\\pc\\OneDrive\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1777032897807-fabric\\instagram-post-square-300dpi.svg",
+      "bytes": 95492,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 71,
+      "colorProfile": "srgb",
+      "pageCount": 1,
+      "pageIndex": 1,
+      "pageName": "post"
+    },
+    {
+      "format": "pdf",
+      "outputPath": "C:\\Users\\pc\\OneDrive\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1777032897807-fabric\\instagram-post-square-300dpi.pdf",
+      "bytes": 50959,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 71,
+      "colorProfile": "srgb",
+      "pageCount": 1,
+      "pageIndex": 1,
+      "pageName": "post"
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,83 @@
+{
+  "version": "1.0",
+  "canvas": {
+    "width": 1050,
+    "height": 600,
+    "backgroundColor": "#1A1A1A",
+    "dpi": 300,
+    "print": {
+      "bleed": {
+        "value": 3,
+        "unit": "mm"
+      },
+      "safeMargin": {
+        "value": 3,
+        "unit": "mm"
+      },
+      "showCropMarks": true,
+      "colorProfile": "cmyk"
+    }
+  },
+  "layers": [
+    {
+      "id": "accent-bar",
+      "type": "rect",
+      "name": "Accent Bar",
+      "visible": true,
+      "zIndex": 1,
+      "properties": {
+        "left": 0,
+        "top": 400,
+        "width": 1050,
+        "height": 5,
+        "fill": "#E2B856"
+      }
+    },
+    {
+      "id": "name-text",
+      "type": "itext",
+      "name": "Name",
+      "visible": true,
+      "zIndex": 2,
+      "properties": {
+        "text": "JOHN DOE",
+        "left": 100,
+        "top": 150,
+        "fontFamily": "Arial",
+        "fontSize": 64,
+        "fill": "#FFFFFF",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "title-text",
+      "type": "itext",
+      "name": "Title",
+      "visible": true,
+      "zIndex": 3,
+      "properties": {
+        "text": "Chief Executive Engineer",
+        "left": 100,
+        "top": 230,
+        "fontFamily": "Arial",
+        "fontSize": 32,
+        "fill": "#A0A0A0"
+      }
+    },
+    {
+      "id": "email-text",
+      "type": "itext",
+      "name": "Email",
+      "visible": true,
+      "zIndex": 4,
+      "properties": {
+        "text": "john@designforge.com",
+        "left": 100,
+        "top": 450,
+        "fontFamily": "Arial",
+        "fontSize": 28,
+        "fill": "#FFFFFF"
+      }
+    }
+  ]
+}

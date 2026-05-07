@@ -1,0 +1,97 @@
+{
+  "fileName": "ganesh-mantra-card-300dpi",
+  "generatedAt": "2026-04-24T12:08:51.958Z",
+  "pageCount": 1,
+  "print": {
+    "dpi": 300,
+    "bleed": 35,
+    "safeMargin": 35,
+    "showCropMarks": true,
+    "showSafetyGuides": false,
+    "colorProfile": "cmyk"
+  },
+  "outputs": [
+    {
+      "format": "png",
+      "outputPath": "C:\\Users\\pc\\OneDrive\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1777032530193-fabric\\ganesh-mantra-card-300dpi.png",
+      "bytes": 48834,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "srgb",
+      "pageCount": 1,
+      "pageIndex": 1,
+      "pageName": "front",
+      "note": "CMYK color conversion is applied to TIFF and JPEG outputs."
+    },
+    {
+      "format": "jpg",
+      "outputPath": "C:\\Users\\pc\\OneDrive\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1777032530193-fabric\\ganesh-mantra-card-300dpi.jpg",
+      "bytes": 1038947,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "cmyk",
+      "pageCount": 1,
+      "pageIndex": 1,
+      "pageName": "front",
+      "note": "CMYK color conversion is applied to TIFF and JPEG outputs."
+    },
+    {
+      "format": "webp",
+      "outputPath": "C:\\Users\\pc\\OneDrive\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1777032530193-fabric\\ganesh-mantra-card-300dpi.webp",
+      "bytes": 15710,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "srgb",
+      "pageCount": 1,
+      "pageIndex": 1,
+      "pageName": "front",
+      "note": "CMYK color conversion is applied to TIFF and JPEG outputs."
+    },
+    {
+      "format": "tiff",
+      "outputPath": "C:\\Users\\pc\\OneDrive\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1777032530193-fabric\\ganesh-mantra-card-300dpi.tiff",
+      "bytes": 1001362,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "cmyk",
+      "pageCount": 1,
+      "pageIndex": 1,
+      "pageName": "front",
+      "note": "CMYK color conversion is applied to TIFF and JPEG outputs."
+    },
+    {
+      "format": "svg",
+      "outputPath": "C:\\Users\\pc\\OneDrive\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1777032530193-fabric\\ganesh-mantra-card-300dpi.svg",
+      "bytes": 37832,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "srgb",
+      "pageCount": 1,
+      "pageIndex": 1,
+      "pageName": "front",
+      "note": "CMYK color conversion is applied to TIFF and JPEG outputs."
+    },
+    {
+      "format": "pdf",
+      "outputPath": "C:\\Users\\pc\\OneDrive\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1777032530193-fabric\\ganesh-mantra-card-300dpi.pdf",
+      "bytes": 24995,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "srgb",
+      "pageCount": 1,
+      "pageIndex": 1,
+      "pageName": "front",
+      "note": "CMYK color conversion is applied to TIFF and JPEG outputs."
+    }
+  ],
+  "notes": [
+    "CMYK color conversion is applied to TIFF and JPEG outputs.",
+    "PDF is generated through Skia/Fabric and remains RGB/vector-friendly in this stack; use the TIFF or JPEG companion for strict CMYK print workflows."
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "version": "1.0",
+  "assets": {
+    "images": [],
+    "fonts": []
+  },
+  "canvas": {
+    "width": 1050,
+    "height": 600,
+    "backgroundColor": "#1A1A1A",
+    "dpi": 300,
+    "print": {
+      "bleed": {
+        "value": 3,
+        "unit": "mm"
+      },
+      "safeMargin": {
+        "value": 3,
+        "unit": "mm"
+      },
+      "showCropMarks": true,
+      "colorProfile": "cmyk"
+    }
+  },
+  "pages": [
+    {
+      "name": "front",
+      "layers": [
+        {
+          "id": "front-bg",
+          "type": "rect",
+          "visible": true,
+          "zIndex": 1,
+          "properties": {
+            "left": 0,
+            "top": 0,
+            "width": 1050,
+            "height": 600,
+            "fill": "#1A1A1A"
+          }
+        },
+        {
+          "id": "front-name",
+          "type": "itext",
+          "visible": true,
+          "zIndex": 2,
+          "properties": {
+            "text": "JOHN DOE",
+            "left": 100,
+            "top": 150,
+            "fontFamily": "Arial",
+            "fontSize": 64,
+            "fill": "#FFFFFF",
+            "fontWeight": "bold"
+          }
+        }
+      ]
+    },
+    {
+      "name": "back",
+      "layers": [
+        {
+          "id": "back-bg",
+          "type": "rect",
+          "visible": true,
+          "zIndex": 1,
+          "properties": {
+            "left": 0,
+            "top": 0,
+            "width": 1050,
+            "height": 600,
+            "fill": "#E2B856"
+          }
+        },
+        {
+          "id": "back-text",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 2,
+          "properties": {
+            "text": "Design Forge\\nMumbai | Delhi | Bengaluru",
+            "left": 120,
+            "top": 180,
+            "width": 700,
+            "fontFamily": "Arial",
+            "fontSize": 42,
+            "fill": "#1A1A1A",
+            "fontWeight": "bold"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "fileName": "fabric-render",
+  "generatedAt": "2026-05-02T13:32:09.031Z",
+  "pageCount": 1,
+  "print": {
+    "dpi": 300,
+    "bleed": 0,
+    "safeMargin": 0,
+    "showCropMarks": false,
+    "showSafetyGuides": false,
+    "colorProfile": "srgb"
+  },
+  "outputs": [
+    {
+      "format": "pdf",
+      "outputPath": "C:\\wamp64\\www\\work_latest1\\jiva_print\\Node.js\\render-engine\\output\\test\\fabric-render.pdf",
+      "bytes": 2956,
+      "dpi": 300,
+      "bleed": 0,
+      "safeMargin": 0,
+      "colorProfile": "srgb",
+      "pageCount": 1,
+      "pageIndex": 1,
+      "pageName": "page-1"
+    }
+  ],
+  "notes": []
+}

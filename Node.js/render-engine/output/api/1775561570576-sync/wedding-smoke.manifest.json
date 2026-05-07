@@ -1,0 +1,53 @@
+{
+  "fileName": "wedding-smoke",
+  "generatedAt": "2026-04-07T11:32:51.111Z",
+  "pageCount": 2,
+  "print": {
+    "dpi": 300,
+    "bleed": 35,
+    "safeMargin": 35,
+    "showCropMarks": true,
+    "showSafetyGuides": false,
+    "colorProfile": "cmyk"
+  },
+  "outputs": [
+    {
+      "format": "png",
+      "outputPath": "C:\\Users\\e\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1775561570576-sync\\wedding-smoke-page-01.png",
+      "bytes": 36434,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "srgb",
+      "pageIndex": 1,
+      "pageName": "front"
+    },
+    {
+      "format": "png",
+      "outputPath": "C:\\Users\\e\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1775561570576-sync\\wedding-smoke-page-02.png",
+      "bytes": 34904,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "srgb",
+      "pageIndex": 2,
+      "pageName": "back"
+    },
+    {
+      "format": "pdf",
+      "outputPath": "C:\\Users\\e\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1775561570576-sync\\wedding-smoke.pdf",
+      "bytes": 60053,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "srgb",
+      "pageCount": 2,
+      "note": "PDF is generated through Skia/Fabric and remains RGB/vector-friendly in this stack; use the TIFF or JPEG companion for strict CMYK print workflows."
+    }
+  ],
+  "notes": [
+    "Multi-page PDF export is enabled for front/back or other multi-page templates.",
+    "CMYK color conversion is applied to TIFF and JPEG outputs.",
+    "PDF is generated through Skia/Fabric and remains RGB/vector-friendly in this stack; use the TIFF or JPEG companion for strict CMYK print workflows."
+  ]
+}

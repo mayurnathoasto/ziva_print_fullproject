@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CardCraft Studio</title>
+    <link rel="stylesheet" href="/public/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <section class="catalog-screen" id="catalog-screen">
+        <header class="catalog-header">
+          <div class="breadcrumbs">Home / Visiting Cards / Standard Visiting Cards / Templates</div>
+          <div class="catalog-hero">
+            <div class="catalog-copy">
+              <h1>Visiting Cards Designs &amp; Templates</h1>
+              <div class="rating-row">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span id="catalog-rating">4.6 (1196)</span>
+              </div>
+            </div>
+            <p class="catalog-text">
+              Check out a variety of designs for business cards. Find a look that fits your business and your style.
+            </p>
+          </div>
+        </header>
+
+        <div class="catalog-body">
+          <aside class="filters-column">
+            <div class="search-box">
+              <input id="template-search" type="search" placeholder="Search templates" />
+              <span class="search-icon">&#8981;</span>
+            </div>
+
+            <div class="make-it-yours-card">
+              <div class="make-it-head">
+                <div>
+                  <h3>Make it yours</h3>
+                  <p>Add your own text and images.</p>
+                </div>
+                <span class="toggle-badge">On</span>
+              </div>
+
+              <div class="filter-block">
+                <div class="filter-heading">
+                  <span>Images</span>
+                  <span>&#8963;</span>
+                </div>
+                <button class="wide-outline-btn" id="jump-to-editor">+ Add image</button>
+              </div>
+
+              <div class="filter-block">
+                <div class="filter-heading">
+                  <span>Text</span>
+                  <span>&#8964;</span>
+                </div>
+              </div>
+
+              <a class="brand-kit-link" href="#">Sign in to use your Brand Kit</a>
+            </div>
+
+            <div class="sidebar-filters">
+              <h3>Filter By</h3>
+              <button class="accordion-row">Design colour <span>&#8964;</span></button>
+              <button class="accordion-row">Styles &amp; Themes <span>&#8964;</span></button>
+              <button class="accordion-row">Logo / Photo Area <span>&#8964;</span></button>
+              <button class="accordion-row">Use Case <span>&#8964;</span></button>
+            </div>
+          </aside>
+
+          <section class="catalog-results">
+            <div class="catalog-toolbar">
+              <span id="template-results-count">0 results</span>
+              <button class="rounded-ghost-btn">Favourites</button>
+            </div>
+            <div class="template-grid" id="template-grid"></div>
+          </section>
+        </div>
+      </section>
+
+      <section class="editor-screen hidden" id="editor-screen">
+        <header class="editor-topbar">
+          <div class="editor-top-left">
+            <div class="brand-lockup">
+              <div class="brand-mark">
+                <span class="brand-top"></span>
+                <span class="brand-bottom"></span>
+              </div>
+              <span class="brand-name">CardCraft</span>
+            </div>
+            <div class="product-name" id="editor-product-name">Standard Visiting Cards</div>
+            <div class="history-actions">
+              <button class="icon-btn" id="go-back-to-catalog" title="Back">&#8592;</button>
+              <button class="icon-btn" id="reload-template" title="Reset">&#8635;</button>
+              <button class="icon-btn" id="undo-action" title="Undo">Undo</button>
+              <button class="icon-btn" id="redo-action" title="Redo">Redo</button>
+            </div>
+          </div>
+          <div class="editor-top-right">
+            <button class="text-btn" id="preview-design-btn">Preview</button>
+            <button class="primary-action-btn" id="export-design-btn">Next</button>
+          </div>
+        </header>
+
+        <div class="editor-layout">
+          <nav class="tool-rail" id="tool-rail">
+            <button class="tool-rail-btn active" data-panel="product"><span>&#8801;</span><strong>Product options</strong></button>
+            <button class="tool-rail-btn" data-panel="text"><span>T</span><strong>Text</strong></button>
+            <button class="tool-rail-btn" data-panel="uploads"><span>&#9635;</span><strong>Uploads</strong></button>
+            <button class="tool-rail-btn" data-panel="graphics"><span>&#9671;</span><strong>Graphics</strong></button>
+            <button class="tool-rail-btn" data-panel="background"><span>&#9641;</span><strong>Background</strong></button>
+            <button class="tool-rail-btn" data-panel="arrange"><span>&#8597;</span><strong>Arrange</strong></button>
+            <button class="tool-rail-btn" data-panel="templates"><span>&#8862;</span><strong>Template</strong></button>
+            <button class="tool-rail-btn" data-panel="template-color"><span>&#9673;</span><strong>Template color</strong></button>
+            <button class="tool-rail-btn" data-panel="admin"><span>+</span><strong>Admin</strong></button>
+          </nav>
+
+          <aside class="left-panel" id="left-panel"></aside>
+
+          <main class="editor-stage">
+            <div class="guide-pills">
+              <span class="guide-pill safe">Safety Area</span>
+              <span class="guide-pill bleed">Bleed</span>
+            </div>
+
+            <div class="selected-toolbar hidden" id="selected-toolbar"></div>
+
+            <div class="canvas-stage-wrap">
+              <div class="stage-measure vertical"><span>5.38cm</span></div>
+              <div class="canvas-board" id="canvas-board">
+                <div class="bleed-frame"></div>
+                <div class="safe-frame"></div>
+                <canvas id="design-canvas" width="1050" height="600"></canvas>
+              </div>
+            </div>
+
+            <div class="stage-measure horizontal"><span>9.19cm</span></div>
+
+            <div class="zoom-control">
+              <button id="zoom-out">-</button>
+              <span id="zoom-value">100%</span>
+              <button id="zoom-in">+</button>
+            </div>
+
+            <button class="help-chip">Need design help?</button>
+          </main>
+
+          <aside class="page-switcher" id="page-switcher"></aside>
+        </div>
+      </section>
+    </div>
+
+    <div class="modal-overlay hidden" id="preview-modal">
+      <div class="modal-card preview-modal-card">
+        <button class="modal-close" id="close-preview-modal">X</button>
+        <div class="modal-header-row">
+          <h2>Design Preview</h2>
+          <div class="modal-actions" id="preview-downloads"></div>
+        </div>
+        <div class="preview-stage">
+          <div class="preview-side">
+            <h3>Front</h3>
+            <img id="preview-front-image" alt="Front preview" />
+          </div>
+          <div class="preview-side">
+            <h3>Back</h3>
+            <img id="preview-back-image" alt="Back preview" />
+          </div>
+        </div>
+        <div class="preview-note" id="preview-note">
+          Export uses the server render engine at 300 DPI when you choose download.
+        </div>
+      </div>
+    </div>
+
+    <script src="/vendor/fabric/fabric.min.js"></script>
+    <script src="/public/app.js"></script>
+  </body>
+</html>

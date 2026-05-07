@@ -1,0 +1,474 @@
+{
+  "id": "regal-dark-clean-grid",
+  "version": "1.0",
+  "preset": "regal-dark-clean-grid",
+  "title": "Luxury dark gold Clean Grid",
+  "subtitle": "Premium centered layout for elegant brands with tuned spacing for editor-based customization",
+  "shortDescription": "Dark premium card with gold typography and a centered formal composition. Variant 3 with safer text spacing and editor-friendly image placement.",
+  "category": "Business Cards",
+  "productLabel": "Standard Visiting Cards",
+  "priceLabel": "100 for INR 210.00",
+  "rating": 4.6,
+  "reviewCount": 1196,
+  "resultCount": 2860,
+  "themeOptions": [
+    {
+      "id": "gold",
+      "label": "Gold",
+      "colors": [
+        "#D4B171",
+        "#5C3A24",
+        "#315947",
+        "#153B63"
+      ],
+      "roles": {
+        "background": "#151515",
+        "primary": "#D4B171",
+        "secondary": "#B0925F",
+        "accent": "#8E6B35"
+      }
+    },
+    {
+      "id": "plum",
+      "label": "Plum",
+      "colors": [
+        "#E0C27E",
+        "#6F2741",
+        "#264D48",
+        "#183C60"
+      ],
+      "roles": {
+        "background": "#171717",
+        "primary": "#E0C27E",
+        "secondary": "#B18B57",
+        "accent": "#6F2741"
+      }
+    }
+  ],
+  "canvas": {
+    "width": 1050,
+    "height": 600,
+    "backgroundColor": "#FFFFFF",
+    "dpi": 300,
+    "print": {
+      "bleed": {
+        "value": 3,
+        "unit": "mm"
+      },
+      "safeMargin": {
+        "value": 3,
+        "unit": "mm"
+      },
+      "showCropMarks": true,
+      "showSafetyGuides": true,
+      "colorProfile": "cmyk"
+    }
+  },
+  "assets": {
+    "images": [],
+    "fonts": []
+  },
+  "pages": [
+    {
+      "name": "front",
+      "metadata": {
+        "themeId": "gold",
+        "imageSlots": [
+          {
+            "id": "profilePhoto",
+            "side": "front",
+            "label": "Profile photo",
+            "left": 122,
+            "top": 170,
+            "width": 170,
+            "height": 170,
+            "frame": "rounded"
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "bg",
+          "type": "rect",
+          "visible": true,
+          "zIndex": 1,
+          "editor": {
+            "kind": "shape",
+            "paletteRole": "background"
+          },
+          "properties": {
+            "left": 0,
+            "top": 0,
+            "width": 1050,
+            "height": 600,
+            "fill": "#151515",
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "profilePhoto-box",
+          "type": "rect",
+          "visible": true,
+          "zIndex": 2,
+          "editor": {
+            "kind": "image-placeholder",
+            "slotId": "profilePhoto"
+          },
+          "properties": {
+            "left": 122,
+            "top": 170,
+            "width": 170,
+            "height": 170,
+            "fill": "#D9D9D9",
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "profilePhoto-label",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 3,
+          "editor": {
+            "kind": "image-placeholder",
+            "slotId": "profilePhoto"
+          },
+          "properties": {
+            "text": "Logo\nor\nPhoto",
+            "left": 130,
+            "top": 192,
+            "width": 154,
+            "fontSize": 20,
+            "fill": "#8C8C8C",
+            "fontFamily": "Segoe UI",
+            "textAlign": "center",
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "full",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 2,
+          "editor": {
+            "kind": "text",
+            "fieldId": "fullName",
+            "label": "Full Name",
+            "paletteRole": "primary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "FULL NAME",
+            "left": 0,
+            "top": 98,
+            "width": 1070,
+            "fontSize": 44,
+            "fill": "#D4B171",
+            "fontWeight": "bold",
+            "fontFamily": "Georgia",
+            "textAlign": "center",
+            "editable": true
+          }
+        },
+        {
+          "id": "job",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 3,
+          "editor": {
+            "kind": "text",
+            "fieldId": "jobTitle",
+            "label": "Job Title",
+            "paletteRole": "secondary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "Job Title",
+            "left": 0,
+            "top": 164,
+            "width": 1070,
+            "fontSize": 28,
+            "fill": "#B0925F",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "center",
+            "editable": true
+          }
+        },
+        {
+          "id": "orn-left",
+          "type": "line",
+          "visible": true,
+          "zIndex": 4,
+          "editor": {
+            "kind": "shape",
+            "paletteRole": "accent"
+          },
+          "properties": {
+            "points": [
+              78,
+              264,
+              448,
+              264
+            ],
+            "stroke": "#8E6B35",
+            "strokeWidth": 4,
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "orn-right",
+          "type": "line",
+          "visible": true,
+          "zIndex": 4,
+          "editor": {
+            "kind": "shape",
+            "paletteRole": "accent"
+          },
+          "properties": {
+            "points": [
+              602,
+              264,
+              972,
+              264
+            ],
+            "stroke": "#8E6B35",
+            "strokeWidth": 4,
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "mark",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 5,
+          "editor": {
+            "kind": "text",
+            "fieldId": "companyMark",
+            "label": "Center Mark",
+            "paletteRole": "primary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "◇",
+            "left": 463,
+            "top": 240,
+            "width": 180,
+            "fontSize": 52,
+            "fill": "#D4B171",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "center",
+            "editable": true
+          }
+        },
+        {
+          "id": "company",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 6,
+          "editor": {
+            "kind": "text",
+            "fieldId": "companyName",
+            "label": "Company Name",
+            "paletteRole": "primary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "COMPANY NAME",
+            "left": 0,
+            "top": 314,
+            "width": 1070,
+            "fontSize": 39,
+            "fill": "#D4B171",
+            "fontWeight": "bold",
+            "fontFamily": "Georgia",
+            "textAlign": "center",
+            "editable": true
+          }
+        },
+        {
+          "id": "phone",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 7,
+          "editor": {
+            "kind": "text",
+            "fieldId": "phoneOther",
+            "label": "Phone / Other",
+            "paletteRole": "secondary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "Phone / Other",
+            "left": 0,
+            "top": 418,
+            "width": 1070,
+            "fontSize": 26,
+            "fill": "#B0925F",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "center",
+            "editable": true
+          }
+        },
+        {
+          "id": "address1",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 8,
+          "editor": {
+            "kind": "text",
+            "fieldId": "addressLine1",
+            "label": "Address Line 1",
+            "paletteRole": "secondary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "Address Line 1",
+            "left": 0,
+            "top": 470,
+            "width": 1070,
+            "fontSize": 22,
+            "fill": "#B0925F",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "center",
+            "editable": true
+          }
+        },
+        {
+          "id": "address2",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 9,
+          "editor": {
+            "kind": "text",
+            "fieldId": "addressLine2",
+            "label": "Address Line 2",
+            "paletteRole": "secondary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "Address Line 2",
+            "left": 0,
+            "top": 505,
+            "width": 1070,
+            "fontSize": 22,
+            "fill": "#B0925F",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "center",
+            "editable": true
+          }
+        },
+        {
+          "id": "web",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 10,
+          "editor": {
+            "kind": "text",
+            "fieldId": "webOther",
+            "label": "Web / Other",
+            "paletteRole": "secondary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "Web / Other",
+            "left": 0,
+            "top": 540,
+            "width": 1070,
+            "fontSize": 22,
+            "fill": "#B0925F",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "center",
+            "editable": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "back",
+      "metadata": {
+        "themeId": "gold"
+      },
+      "layers": [
+        {
+          "id": "back-bg",
+          "type": "rect",
+          "visible": true,
+          "zIndex": 1,
+          "editor": {
+            "kind": "shape",
+            "paletteRole": "background"
+          },
+          "properties": {
+            "left": 0,
+            "top": 0,
+            "width": 1050,
+            "height": 600,
+            "fill": "#151515",
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "backHeadline",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 2,
+          "editor": {
+            "kind": "text",
+            "fieldId": "backHeadline",
+            "label": "Back Headline",
+            "paletteRole": "primary",
+            "pageName": "back"
+          },
+          "properties": {
+            "text": "Elegant premium finish",
+            "left": 0,
+            "top": 164,
+            "width": 1070,
+            "fontSize": 50,
+            "fill": "#D4B171",
+            "fontWeight": "bold",
+            "fontFamily": "Georgia",
+            "textAlign": "center",
+            "editable": true
+          }
+        },
+        {
+          "id": "backBody",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 3,
+          "editor": {
+            "kind": "text",
+            "fieldId": "backBody",
+            "label": "Back Description",
+            "paletteRole": "secondary",
+            "pageName": "back"
+          },
+          "properties": {
+            "text": "Perfect for luxury salons, consultants, and boutique brands.",
+            "left": 135,
+            "top": 282,
+            "width": 800,
+            "fontSize": 29,
+            "fill": "#B0925F",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "center",
+            "editable": true
+          }
+        }
+      ]
+    }
+  ]
+}

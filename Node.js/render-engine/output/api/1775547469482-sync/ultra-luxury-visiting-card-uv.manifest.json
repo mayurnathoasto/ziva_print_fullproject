@@ -1,0 +1,75 @@
+{
+  "fileName": "ultra-luxury-visiting-card-uv",
+  "generatedAt": "2026-04-07T07:37:49.985Z",
+  "pageCount": 2,
+  "print": {
+    "dpi": 300,
+    "bleed": 35,
+    "safeMargin": 35,
+    "showCropMarks": true,
+    "showSafetyGuides": false,
+    "colorProfile": "cmyk"
+  },
+  "outputs": [
+    {
+      "format": "png",
+      "outputPath": "C:\\Users\\e\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1775547469482-sync\\ultra-luxury-visiting-card-uv-page-01.png",
+      "bytes": 23206,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "srgb",
+      "pageIndex": 1,
+      "pageName": "front"
+    },
+    {
+      "format": "png",
+      "outputPath": "C:\\Users\\e\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1775547469482-sync\\ultra-luxury-visiting-card-uv-page-02.png",
+      "bytes": 24643,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "srgb",
+      "pageIndex": 2,
+      "pageName": "back"
+    },
+    {
+      "format": "pdf",
+      "outputPath": "C:\\Users\\e\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1775547469482-sync\\ultra-luxury-visiting-card-uv.pdf",
+      "bytes": 28411,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "srgb",
+      "pageCount": 2,
+      "note": "PDF is generated through Skia/Fabric and remains RGB/vector-friendly in this stack; use the TIFF or JPEG companion for strict CMYK print workflows."
+    },
+    {
+      "format": "tiff",
+      "outputPath": "C:\\Users\\e\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1775547469482-sync\\ultra-luxury-visiting-card-uv-page-01.tiff",
+      "bytes": 975160,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "cmyk",
+      "pageIndex": 1,
+      "pageName": "front"
+    },
+    {
+      "format": "tiff",
+      "outputPath": "C:\\Users\\e\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1775547469482-sync\\ultra-luxury-visiting-card-uv-page-02.tiff",
+      "bytes": 973574,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "cmyk",
+      "pageIndex": 2,
+      "pageName": "back"
+    }
+  ],
+  "notes": [
+    "Multi-page PDF export is enabled for front/back or other multi-page templates.",
+    "CMYK color conversion is applied to TIFF and JPEG outputs.",
+    "PDF is generated through Skia/Fabric and remains RGB/vector-friendly in this stack; use the TIFF or JPEG companion for strict CMYK print workflows."
+  ]
+}

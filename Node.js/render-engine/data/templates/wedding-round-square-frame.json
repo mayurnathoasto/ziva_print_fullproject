@@ -1,0 +1,393 @@
+{
+  "id": "wedding-round-square-frame",
+  "version": "1.0",
+  "preset": "wedding-round-square-frame",
+  "title": "Wedding round floral Square Frame",
+  "subtitle": "Elegant wedding card with circular photo frame with tuned spacing for editor-based customization",
+  "shortDescription": "Soft wedding invitation style with a round image frame and formal typography. Variant 7 with safer text spacing and editor-friendly image placement.",
+  "category": "Business Cards",
+  "productLabel": "Standard Visiting Cards",
+  "priceLabel": "100 for INR 230.00",
+  "rating": 4.6,
+  "reviewCount": 1196,
+  "resultCount": 2860,
+  "themeOptions": [
+    {
+      "id": "rose",
+      "label": "Rose",
+      "colors": [
+        "#b8617a",
+        "#e9c6cf",
+        "#f7f0f2",
+        "#6c4453"
+      ],
+      "roles": {
+        "background": "#f7f0f2",
+        "primary": "#b8617a",
+        "secondary": "#6c4453",
+        "accent": "#e9c6cf"
+      }
+    },
+    {
+      "id": "sage",
+      "label": "Sage",
+      "colors": [
+        "#708c7d",
+        "#dfe8e1",
+        "#f8faf8",
+        "#516358"
+      ],
+      "roles": {
+        "background": "#f8faf8",
+        "primary": "#708c7d",
+        "secondary": "#516358",
+        "accent": "#dfe8e1"
+      }
+    }
+  ],
+  "canvas": {
+    "width": 1050,
+    "height": 600,
+    "backgroundColor": "#FFFFFF",
+    "dpi": 300,
+    "print": {
+      "bleed": {
+        "value": 3,
+        "unit": "mm"
+      },
+      "safeMargin": {
+        "value": 3,
+        "unit": "mm"
+      },
+      "showCropMarks": true,
+      "showSafetyGuides": true,
+      "colorProfile": "cmyk"
+    }
+  },
+  "assets": {
+    "images": [],
+    "fonts": []
+  },
+  "pages": [
+    {
+      "name": "front",
+      "metadata": {
+        "themeId": "rose",
+        "imageSlots": [
+          {
+            "id": "couplePhoto",
+            "side": "front",
+            "label": "Couple photo",
+            "left": 118,
+            "top": 150,
+            "width": 220,
+            "height": 220,
+            "frame": "rect"
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "bg",
+          "type": "rect",
+          "visible": true,
+          "zIndex": 1,
+          "editor": {
+            "kind": "shape",
+            "paletteRole": "background"
+          },
+          "properties": {
+            "left": 0,
+            "top": 0,
+            "width": 1050,
+            "height": 600,
+            "fill": "#f7f0f2",
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "band-top",
+          "type": "rect",
+          "visible": true,
+          "zIndex": 2,
+          "editor": {
+            "kind": "shape",
+            "paletteRole": "accent"
+          },
+          "properties": {
+            "left": 0,
+            "top": 0,
+            "width": 1050,
+            "height": 78,
+            "fill": "#e9c6cf",
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "band-bottom",
+          "type": "rect",
+          "visible": true,
+          "zIndex": 2,
+          "editor": {
+            "kind": "shape",
+            "paletteRole": "accent"
+          },
+          "properties": {
+            "left": 0,
+            "top": 522,
+            "width": 1050,
+            "height": 78,
+            "fill": "#e9c6cf",
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "couplePhoto-box",
+          "type": "rect",
+          "visible": true,
+          "zIndex": 3,
+          "editor": {
+            "kind": "image-placeholder",
+            "slotId": "couplePhoto"
+          },
+          "properties": {
+            "left": 118,
+            "top": 150,
+            "width": 220,
+            "height": 220,
+            "fill": "#D9D9D9",
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "couplePhoto-label",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 4,
+          "editor": {
+            "kind": "image-placeholder",
+            "slotId": "couplePhoto"
+          },
+          "properties": {
+            "text": "Couple\nPhoto",
+            "left": 126,
+            "top": 172,
+            "width": 204,
+            "fontSize": 20,
+            "fill": "#8C8C8C",
+            "fontFamily": "Segoe UI",
+            "textAlign": "center",
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "headline",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 10,
+          "editor": {
+            "kind": "text",
+            "fieldId": "companyName",
+            "label": "Wedding Title",
+            "paletteRole": "primary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "Aarav weds Meera",
+            "left": 396,
+            "top": 166,
+            "width": 540,
+            "fontSize": 49,
+            "fill": "#b8617a",
+            "fontWeight": "bold",
+            "fontFamily": "Georgia",
+            "textAlign": "left",
+            "editable": true
+          }
+        },
+        {
+          "id": "subhead",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 11,
+          "editor": {
+            "kind": "text",
+            "fieldId": "companyMessage",
+            "label": "Ceremony Line",
+            "paletteRole": "secondary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "Together with their families invite you to celebrate",
+            "left": 396,
+            "top": 246,
+            "width": 520,
+            "fontSize": 25,
+            "fill": "#6c4453",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "left",
+            "editable": true
+          }
+        },
+        {
+          "id": "date",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 12,
+          "editor": {
+            "kind": "text",
+            "fieldId": "fullName",
+            "label": "Date",
+            "paletteRole": "secondary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "12 December 2026",
+            "left": 396,
+            "top": 330,
+            "width": 520,
+            "fontSize": 31,
+            "fill": "#6c4453",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "left",
+            "editable": true
+          }
+        },
+        {
+          "id": "venue",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 13,
+          "editor": {
+            "kind": "text",
+            "fieldId": "addressLine1",
+            "label": "Venue",
+            "paletteRole": "secondary",
+            "pageName": "front"
+          },
+          "properties": {
+            "text": "Royal Garden Palace, Jaipur",
+            "left": 396,
+            "top": 380,
+            "width": 520,
+            "fontSize": 27,
+            "fill": "#6c4453",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "left",
+            "editable": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "back",
+      "metadata": {
+        "themeId": "rose"
+      },
+      "layers": [
+        {
+          "id": "bg-back",
+          "type": "rect",
+          "visible": true,
+          "zIndex": 1,
+          "editor": {
+            "kind": "shape",
+            "paletteRole": "background"
+          },
+          "properties": {
+            "left": 0,
+            "top": 0,
+            "width": 1050,
+            "height": 600,
+            "fill": "#f7f0f2",
+            "selectable": false,
+            "evented": false
+          }
+        },
+        {
+          "id": "backHeadline",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 2,
+          "editor": {
+            "kind": "text",
+            "fieldId": "backHeadline",
+            "label": "Back Headline",
+            "paletteRole": "primary",
+            "pageName": "back"
+          },
+          "properties": {
+            "text": "Wedding Program",
+            "left": 0,
+            "top": 102,
+            "width": 1070,
+            "fontSize": 47,
+            "fill": "#b8617a",
+            "fontWeight": "bold",
+            "fontFamily": "Georgia",
+            "textAlign": "center",
+            "editable": true
+          }
+        },
+        {
+          "id": "backBody",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 3,
+          "editor": {
+            "kind": "text",
+            "fieldId": "backBody",
+            "label": "Schedule",
+            "paletteRole": "secondary",
+            "pageName": "back"
+          },
+          "properties": {
+            "text": "Mehendi 5 PM\nBaraat 7 PM\nDinner 8 PM\nReception 9 PM",
+            "left": 260,
+            "top": 196,
+            "width": 550,
+            "fontSize": 29,
+            "fill": "#6c4453",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "center",
+            "editable": true
+          }
+        },
+        {
+          "id": "footer",
+          "type": "textbox",
+          "visible": true,
+          "zIndex": 4,
+          "editor": {
+            "kind": "text",
+            "fieldId": "backFooter",
+            "label": "Footer",
+            "paletteRole": "secondary",
+            "pageName": "back"
+          },
+          "properties": {
+            "text": "With blessings from all our loved ones",
+            "left": 180,
+            "top": 484,
+            "width": 710,
+            "fontSize": 24,
+            "fill": "#6c4453",
+            "fontWeight": "normal",
+            "fontFamily": "Georgia",
+            "textAlign": "center",
+            "editable": true
+          }
+        }
+      ]
+    }
+  ]
+}

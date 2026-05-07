@@ -1,0 +1,75 @@
+{
+  "fileName": "prisha-tuition-delhi-visiting-card",
+  "generatedAt": "2026-04-07T11:26:13.064Z",
+  "pageCount": 2,
+  "print": {
+    "dpi": 300,
+    "bleed": 35,
+    "safeMargin": 35,
+    "showCropMarks": true,
+    "showSafetyGuides": false,
+    "colorProfile": "cmyk"
+  },
+  "outputs": [
+    {
+      "format": "png",
+      "outputPath": "C:\\Users\\e\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1775561172346-sync\\prisha-tuition-delhi-visiting-card-page-01.png",
+      "bytes": 34217,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "srgb",
+      "pageIndex": 1,
+      "pageName": "front"
+    },
+    {
+      "format": "png",
+      "outputPath": "C:\\Users\\e\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1775561172346-sync\\prisha-tuition-delhi-visiting-card-page-02.png",
+      "bytes": 36175,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "srgb",
+      "pageIndex": 2,
+      "pageName": "back"
+    },
+    {
+      "format": "pdf",
+      "outputPath": "C:\\Users\\e\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1775561172346-sync\\prisha-tuition-delhi-visiting-card.pdf",
+      "bytes": 58358,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "srgb",
+      "pageCount": 2,
+      "note": "PDF is generated through Skia/Fabric and remains RGB/vector-friendly in this stack; use the TIFF or JPEG companion for strict CMYK print workflows."
+    },
+    {
+      "format": "tiff",
+      "outputPath": "C:\\Users\\e\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1775561172346-sync\\prisha-tuition-delhi-visiting-card-page-01.tiff",
+      "bytes": 1001970,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "cmyk",
+      "pageIndex": 1,
+      "pageName": "front"
+    },
+    {
+      "format": "tiff",
+      "outputPath": "C:\\Users\\e\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1775561172346-sync\\prisha-tuition-delhi-visiting-card-page-02.tiff",
+      "bytes": 1029766,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "cmyk",
+      "pageIndex": 2,
+      "pageName": "back"
+    }
+  ],
+  "notes": [
+    "Multi-page PDF export is enabled for front/back or other multi-page templates.",
+    "CMYK color conversion is applied to TIFF and JPEG outputs.",
+    "PDF is generated through Skia/Fabric and remains RGB/vector-friendly in this stack; use the TIFF or JPEG companion for strict CMYK print workflows."
+  ]
+}

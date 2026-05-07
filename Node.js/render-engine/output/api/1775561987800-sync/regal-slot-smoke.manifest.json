@@ -1,0 +1,40 @@
+{
+  "fileName": "regal-slot-smoke",
+  "generatedAt": "2026-04-07T11:39:48.228Z",
+  "pageCount": 2,
+  "print": {
+    "dpi": 300,
+    "bleed": 35,
+    "safeMargin": 35,
+    "showCropMarks": true,
+    "showSafetyGuides": false,
+    "colorProfile": "cmyk"
+  },
+  "outputs": [
+    {
+      "format": "png",
+      "outputPath": "C:\\Users\\e\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1775561987800-sync\\regal-slot-smoke-page-01.png",
+      "bytes": 35680,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "srgb",
+      "pageIndex": 1,
+      "pageName": "front"
+    },
+    {
+      "format": "png",
+      "outputPath": "C:\\Users\\e\\Desktop\\Node.js\\Node.js\\render-engine\\output\\api\\1775561987800-sync\\regal-slot-smoke-page-02.png",
+      "bytes": 30440,
+      "dpi": 300,
+      "bleed": 35,
+      "safeMargin": 35,
+      "colorProfile": "srgb",
+      "pageIndex": 2,
+      "pageName": "back"
+    }
+  ],
+  "notes": [
+    "CMYK color conversion is applied to TIFF and JPEG outputs."
+  ]
+}
